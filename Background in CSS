@@ -1,0 +1,26 @@
+<html>
+    <header>
+        <title>
+            Background
+        </title>
+        <style>
+            h1{background-color:bisque}
+            body{background-image: url(https://static.vecteezy.com/system/resources/thumbnails/001/971/264/small/beautiful-cherry-blossom-with-bokeh-lights-background-concept-free-vector.jpg);
+                 background-repeat:no-repeat;
+                 background-position:left-top;
+                 background-attachment:fixed}
+                 #grad1{height:150px;
+                      background: linear-gradient(red,orange,yellow,green,blue,indigo,violet)}
+        </style>
+    </header>
+    <body>
+        <h1>
+            Background Effect
+        </h1>
+        <p>
+           In CSS, "background effects" refer to various properties used to control the appearance of an element's background, allowing for colors, images, gradients, and advanced visual enhancements like blurring and blending.  
+        </p>
+        <div id="grad1"></div>
+        <div id="grad2"></div>
+    </body>
+</html>
